@@ -1,31 +1,17 @@
-# Hey, I'm Big 👋
+<a href="https://chanakanit.vercel.app/">
+  <img src="./banner.svg" width="100%" alt="Chanakan Unkhaow - IT Student @ KMUTT" />
+</a>
 
-**IT Student @ KMUTT**
-
-I build web applications, connect services, and occasionally get carried away exploring how things work behind the scenes.
-
-A lot of my projects involve more than just building a UI. I've worked on things like financial tracking with AI-powered bookkeeping, a multimodal English tutor, and systems that bring APIs, databases, and authentication together.
-
-### What I'm Working With
-
-Most of my projects revolve around:
-
-- **Full-stack Development** — From frontend interactions to backend logic and database design.
-- **AI Integration** — Exploring how models like Gemini can become part of an actual application's workflow, rather than just a chatbot.
-- **System Integration** — Connecting APIs, third-party services, authentication, and different parts of an application.
-
-### My Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java" />
+<p align="center">
+  <a href="https://chanakanit.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="mailto:chanakanbbig@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/b.bigo.o">
+    <img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  </a>
 </p>
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,nodejs,express,spring" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,docker,git,github,postman,figma" />
-</p>
-
-### Find Me
-
-[Portfolio](https://chanakanit.vercel.app/) · [Email](mailto:chanakanbbig@gmail.com) · [Instagram](https://www.instagram.com/b.bigo.o)
